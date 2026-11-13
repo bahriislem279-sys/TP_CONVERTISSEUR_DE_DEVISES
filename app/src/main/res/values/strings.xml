@@ -1,13 +1,24 @@
 <resources>
     <string name="app_name">Currency Converter</string>
-    <string name="titre_app">Currency Converter</string>
-    <string name="btn_convertir">CONVERTIR</string>
-    <string name="valeur_initiale_montant">0</string>
-    <string name="msg_erreur_montant_zero">Veuillez saisir un montant</string>
-    <string name="desc_inverser">Échanger les devises</string>
-    <string name="touche_c">C</string>
-    <string name="touche_point">.</string>
+    <string name="titre">Currency Converter</string>
+    <string name="convertir">Convertir</string>
+    <string name="montant_initial">0</string>
+    <string name="resultat_initial">0.00</string>
+    <string name="erreur_montant">Veuillez saisir un montant</string>
+    <string name="inverser">Inverser les devises</string>
+    <string name="effacer">C</string>
+    <string name="point">.</string>
 
+    <string name="chiffre_0">0</string>
+    <string name="chiffre_1">1</string>
+    <string name="chiffre_2">2</string>
+    <string name="chiffre_3">3</string>
+    <string name="chiffre_4">4</string>
+    <string name="chiffre_5">5</string>
+    <string name="chiffre_6">6</string>
+    <string name="chiffre_7">7</string>
+    <string name="chiffre_8">8</string>
+    <string name="chiffre_9">9</string>
     <string-array name="devises">
         <item>USD</item>
         <item>EUR</item>
